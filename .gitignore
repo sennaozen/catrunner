@@ -1,0 +1,63 @@
+# ===================================
+# Unity .gitignore
+# ===================================
+
+# Unity'nin otomatik oluşturduğu klasörler
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]ser[Ss]ettings/
+
+# Asset meta dosyaları HARİÇ tutulmamalı (Unity'nin asset referansları için gerekli)
+# Bu yüzden .meta dosyalarını İGNORE ETMİYORUZ
+
+# Visual Studio / Rider / VS Code önbellekleri
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D oluşturulan dosyalar
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics oluşturulan dosyalar
+crashlytics-build.properties
+
+# Packman önbelleği
+.upm/
+
+# Addressables oluşturulan dosyalar
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/Library/
+
+# Native diller için derleme önbellekleri
+.gradle/
+ExportedObj/
+
+# Mac/Windows sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Ortam değişkenleri / gizli anahtarlar (örn. reklam SDK anahtarları için ileride kullanışlı)
+.env
+*.env.local
